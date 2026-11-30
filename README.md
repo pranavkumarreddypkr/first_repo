@@ -1,4 +1,4 @@
 # first_repo
 This my first repository\
 <br>
-Author-pkr
+Author-pkr(pranav kumar reddy)
